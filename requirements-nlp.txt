@@ -1,0 +1,3 @@
+# Optional local writing-analysis integrations. The editor works without these.
+spacy>=3.7,<4
+textstat>=0.7,<1
